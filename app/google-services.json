@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "419658905272",
+    "project_id": "oksabayu-uas",
+    "storage_bucket": "oksabayu-uas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:419658905272:android:078b7285bfb9ca1432a64d",
+        "android_client_info": {
+          "package_name": "id.ac.unp.ft.informatika.oksabayu_uas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS2kjyHVrPOuyrtU-nQEB98dTjCfWd-cw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
